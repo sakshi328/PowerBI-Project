@@ -1,4 +1,4 @@
-<img width="1308" height="737" alt="Screenshot 2026-12-22 104327" src="https://github.com/user-attachments/assets/6ef352b1-1e84-468e-9a4f-989c234823da" />
+
 # PowerBI-Project
 # HR Analytics Dashboard | Power BI
 
